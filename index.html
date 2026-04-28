@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>منصة ترجمة الملفات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌍 منصة ترجمة الملفات</h1>
+
+<div class="card">
+  <h2>رفع الملف</h2>
+  <input type="file" id="fileInput">
+</div>
+
+<div class="card">
+  <h2>اختيار اللغة</h2>
+  <select id="language">
+    <option>العربية</option>
+    <option>English</option>
+    <option>French</option>
+  </select>
+</div>
+
+<div class="card">
+  <button onclick="translateFile()">ترجمة الملف</button>
+</div>
+
+<p id="output"></p>
+
+<a id="downloadBtn" style="display:none;" download="translated-file.txt">
+  <button>حفظ الملف المترجم</button>
+</a>
+
+<footer>تم اعداده بواسطة عبدالله علي</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
